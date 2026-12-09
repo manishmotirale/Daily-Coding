@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/manishmotirale/Daily-Coading/tree/master/0036-valid-sudoku) |
 | [0063-unique-paths-ii](https://github.com/manishmotirale/Daily-Coading/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/manishmotirale/Daily-Coading/tree/master/0064-minimum-path-sum) |
+| [0084-largest-rectangle-in-histogram](https://github.com/manishmotirale/Daily-Coading/tree/master/0084-largest-rectangle-in-histogram) |
 | [0090-subsets-ii](https://github.com/manishmotirale/Daily-Coading/tree/master/0090-subsets-ii) |
 | [0120-triangle](https://github.com/manishmotirale/Daily-Coading/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/manishmotirale/Daily-Coading/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -259,4 +260,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/manishmotirale/Daily-Coading/tree/master/0673-number-of-longest-increasing-subsequence) |
+## Stack
+|  |
+| ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/manishmotirale/Daily-Coading/tree/master/0084-largest-rectangle-in-histogram) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/manishmotirale/Daily-Coading/tree/master/0084-largest-rectangle-in-histogram) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/manishmotirale/Daily-Coading/tree/master/0084-largest-rectangle-in-histogram) |
 <!---LeetCode Topics End-->
