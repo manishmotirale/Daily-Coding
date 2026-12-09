@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0063-unique-paths-ii](https://github.com/manishmotirale/Daily-Coading/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/manishmotirale/Daily-Coading/tree/master/0064-minimum-path-sum) |
 | [0084-largest-rectangle-in-histogram](https://github.com/manishmotirale/Daily-Coading/tree/master/0084-largest-rectangle-in-histogram) |
+| [0085-maximal-rectangle](https://github.com/manishmotirale/Daily-Coading/tree/master/0085-maximal-rectangle) |
 | [0090-subsets-ii](https://github.com/manishmotirale/Daily-Coading/tree/master/0090-subsets-ii) |
 | [0120-triangle](https://github.com/manishmotirale/Daily-Coading/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/manishmotirale/Daily-Coading/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/manishmotirale/Daily-Coading/tree/master/0036-valid-sudoku) |
 | [0063-unique-paths-ii](https://github.com/manishmotirale/Daily-Coading/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/manishmotirale/Daily-Coading/tree/master/0064-minimum-path-sum) |
+| [0085-maximal-rectangle](https://github.com/manishmotirale/Daily-Coading/tree/master/0085-maximal-rectangle) |
 | [0883-projection-area-of-3d-shapes](https://github.com/manishmotirale/Daily-Coading/tree/master/0883-projection-area-of-3d-shapes) |
 | [0931-minimum-falling-path-sum](https://github.com/manishmotirale/Daily-Coading/tree/master/0931-minimum-falling-path-sum) |
 | [1463-cherry-pickup-ii](https://github.com/manishmotirale/Daily-Coading/tree/master/1463-cherry-pickup-ii) |
@@ -110,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0064-minimum-path-sum](https://github.com/manishmotirale/Daily-Coading/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/manishmotirale/Daily-Coading/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/manishmotirale/Daily-Coading/tree/master/0072-edit-distance) |
+| [0085-maximal-rectangle](https://github.com/manishmotirale/Daily-Coading/tree/master/0085-maximal-rectangle) |
 | [0115-distinct-subsequences](https://github.com/manishmotirale/Daily-Coading/tree/master/0115-distinct-subsequences) |
 | [0120-triangle](https://github.com/manishmotirale/Daily-Coading/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/manishmotirale/Daily-Coading/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -264,10 +267,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/manishmotirale/Daily-Coading/tree/master/0084-largest-rectangle-in-histogram) |
+| [0085-maximal-rectangle](https://github.com/manishmotirale/Daily-Coading/tree/master/0085-maximal-rectangle) |
 ## Monotonic Stack
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/manishmotirale/Daily-Coading/tree/master/0084-largest-rectangle-in-histogram) |
+| [0085-maximal-rectangle](https://github.com/manishmotirale/Daily-Coading/tree/master/0085-maximal-rectangle) |
 ## Range Minimum/Maximum Query
 |  |
 | ------- |
