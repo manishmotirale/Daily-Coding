@@ -3,11 +3,11 @@
 #include <vector>
 using namespace std;
 
-    // Problem Statement: Given a binary matrix containing only 0s and 1s, find the maximum area of a rectangular submatrix consisting entirely of 1's.
-    // Return the Maximum Area
+// Problem Statement: Given a binary matrix containing only 0s and 1s, find the maximum area of a rectangular submatrix consisting entirely of 1's.
+// Return the Maximum Area
 
-    // Optimized Approach using Stack -> TC O(N*M) , SC O(M)
-    int largestRectangleArea(vector<int> &histo) {
+// Optimized Approach using Stack -> TC O(N*M) , SC O(M)
+int largestRectangleArea(vector<int> &histo) {
     stack<int> st;
     int maxA = 0;
     int n = histo.size();
