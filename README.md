@@ -195,6 +195,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0210-course-schedule-ii](https://github.com/manishmotirale/Daily-Coading/tree/master/0210-course-schedule-ii) |
 | [0322-coin-change](https://github.com/manishmotirale/Daily-Coading/tree/master/0322-coin-change) |
+| [0547-number-of-provinces](https://github.com/manishmotirale/Daily-Coading/tree/master/0547-number-of-provinces) |
 ## Complete Knapsack
 |  |
 | ------- |
@@ -285,12 +286,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0210-course-schedule-ii](https://github.com/manishmotirale/Daily-Coading/tree/master/0210-course-schedule-ii) |
+| [0547-number-of-provinces](https://github.com/manishmotirale/Daily-Coading/tree/master/0547-number-of-provinces) |
 ## Graph Theory
 |  |
 | ------- |
 | [0210-course-schedule-ii](https://github.com/manishmotirale/Daily-Coading/tree/master/0210-course-schedule-ii) |
+| [0547-number-of-provinces](https://github.com/manishmotirale/Daily-Coading/tree/master/0547-number-of-provinces) |
 ## Topological Sort
 |  |
 | ------- |
 | [0210-course-schedule-ii](https://github.com/manishmotirale/Daily-Coading/tree/master/0210-course-schedule-ii) |
+## Union-Find
+|  |
+| ------- |
+| [0547-number-of-provinces](https://github.com/manishmotirale/Daily-Coading/tree/master/0547-number-of-provinces) |
 <!---LeetCode Topics End-->
