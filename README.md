@@ -193,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0210-course-schedule-ii](https://github.com/manishmotirale/Daily-Coading/tree/master/0210-course-schedule-ii) |
 | [0322-coin-change](https://github.com/manishmotirale/Daily-Coading/tree/master/0322-coin-change) |
 ## Complete Knapsack
 |  |
@@ -280,4 +281,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/manishmotirale/Daily-Coading/tree/master/0084-largest-rectangle-in-histogram) |
+## Depth-First Search
+|  |
+| ------- |
+| [0210-course-schedule-ii](https://github.com/manishmotirale/Daily-Coading/tree/master/0210-course-schedule-ii) |
+## Graph Theory
+|  |
+| ------- |
+| [0210-course-schedule-ii](https://github.com/manishmotirale/Daily-Coading/tree/master/0210-course-schedule-ii) |
+## Topological Sort
+|  |
+| ------- |
+| [0210-course-schedule-ii](https://github.com/manishmotirale/Daily-Coading/tree/master/0210-course-schedule-ii) |
 <!---LeetCode Topics End-->
