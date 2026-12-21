@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0416-partition-equal-subset-sum](https://github.com/manishmotirale/Daily-Coading/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/manishmotirale/Daily-Coading/tree/master/0494-target-sum) |
 | [0518-coin-change-ii](https://github.com/manishmotirale/Daily-Coading/tree/master/0518-coin-change-ii) |
+| [0542-01-matrix](https://github.com/manishmotirale/Daily-Coading/tree/master/0542-01-matrix) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/manishmotirale/Daily-Coading/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/manishmotirale/Daily-Coading/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/manishmotirale/Daily-Coading/tree/master/0718-maximum-length-of-repeated-subarray) |
@@ -72,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0064-minimum-path-sum](https://github.com/manishmotirale/Daily-Coading/tree/master/0064-minimum-path-sum) |
 | [0085-maximal-rectangle](https://github.com/manishmotirale/Daily-Coading/tree/master/0085-maximal-rectangle) |
 | [0200-number-of-islands](https://github.com/manishmotirale/Daily-Coading/tree/master/0200-number-of-islands) |
+| [0542-01-matrix](https://github.com/manishmotirale/Daily-Coading/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/manishmotirale/Daily-Coading/tree/master/0733-flood-fill) |
 | [0883-projection-area-of-3d-shapes](https://github.com/manishmotirale/Daily-Coading/tree/master/0883-projection-area-of-3d-shapes) |
 | [0931-minimum-falling-path-sum](https://github.com/manishmotirale/Daily-Coading/tree/master/0931-minimum-falling-path-sum) |
@@ -138,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0494-target-sum](https://github.com/manishmotirale/Daily-Coading/tree/master/0494-target-sum) |
 | [0516-longest-palindromic-subsequence](https://github.com/manishmotirale/Daily-Coading/tree/master/0516-longest-palindromic-subsequence) |
 | [0518-coin-change-ii](https://github.com/manishmotirale/Daily-Coading/tree/master/0518-coin-change-ii) |
+| [0542-01-matrix](https://github.com/manishmotirale/Daily-Coading/tree/master/0542-01-matrix) |
 | [0583-delete-operation-for-two-strings](https://github.com/manishmotirale/Daily-Coading/tree/master/0583-delete-operation-for-two-strings) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/manishmotirale/Daily-Coading/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/manishmotirale/Daily-Coading/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
@@ -202,6 +205,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/manishmotirale/Daily-Coading/tree/master/0200-number-of-islands) |
 | [0210-course-schedule-ii](https://github.com/manishmotirale/Daily-Coading/tree/master/0210-course-schedule-ii) |
 | [0322-coin-change](https://github.com/manishmotirale/Daily-Coading/tree/master/0322-coin-change) |
+| [0542-01-matrix](https://github.com/manishmotirale/Daily-Coading/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/manishmotirale/Daily-Coading/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/manishmotirale/Daily-Coading/tree/master/0684-redundant-connection) |
 | [0733-flood-fill](https://github.com/manishmotirale/Daily-Coading/tree/master/0733-flood-fill) |
