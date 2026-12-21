@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/manishmotirale/Daily-Coading/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/manishmotirale/Daily-Coading/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/manishmotirale/Daily-Coading/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
+| [0130-surrounded-regions](https://github.com/manishmotirale/Daily-Coading/tree/master/0130-surrounded-regions) |
 | [0136-single-number](https://github.com/manishmotirale/Daily-Coading/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/manishmotirale/Daily-Coading/tree/master/0137-single-number-ii) |
 | [0149-max-points-on-a-line](https://github.com/manishmotirale/Daily-Coading/tree/master/0149-max-points-on-a-line) |
@@ -74,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0063-unique-paths-ii](https://github.com/manishmotirale/Daily-Coading/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/manishmotirale/Daily-Coading/tree/master/0064-minimum-path-sum) |
 | [0085-maximal-rectangle](https://github.com/manishmotirale/Daily-Coading/tree/master/0085-maximal-rectangle) |
+| [0130-surrounded-regions](https://github.com/manishmotirale/Daily-Coading/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/manishmotirale/Daily-Coading/tree/master/0200-number-of-islands) |
 | [0542-01-matrix](https://github.com/manishmotirale/Daily-Coading/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/manishmotirale/Daily-Coading/tree/master/0733-flood-fill) |
@@ -208,6 +210,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0130-surrounded-regions](https://github.com/manishmotirale/Daily-Coading/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/manishmotirale/Daily-Coading/tree/master/0200-number-of-islands) |
 | [0210-course-schedule-ii](https://github.com/manishmotirale/Daily-Coading/tree/master/0210-course-schedule-ii) |
 | [0322-coin-change](https://github.com/manishmotirale/Daily-Coading/tree/master/0322-coin-change) |
@@ -309,6 +312,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0130-surrounded-regions](https://github.com/manishmotirale/Daily-Coading/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/manishmotirale/Daily-Coading/tree/master/0200-number-of-islands) |
 | [0210-course-schedule-ii](https://github.com/manishmotirale/Daily-Coading/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/manishmotirale/Daily-Coading/tree/master/0547-number-of-provinces) |
@@ -327,6 +331,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 |  |
 | ------- |
+| [0130-surrounded-regions](https://github.com/manishmotirale/Daily-Coading/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/manishmotirale/Daily-Coading/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/manishmotirale/Daily-Coading/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/manishmotirale/Daily-Coading/tree/master/0684-redundant-connection) |
