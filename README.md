@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0149-max-points-on-a-line](https://github.com/manishmotirale/Daily-Coading/tree/master/0149-max-points-on-a-line) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/manishmotirale/Daily-Coading/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0200-number-of-islands](https://github.com/manishmotirale/Daily-Coading/tree/master/0200-number-of-islands) |
+| [0204-count-primes](https://github.com/manishmotirale/Daily-Coading/tree/master/0204-count-primes) |
 | [0300-longest-increasing-subsequence](https://github.com/manishmotirale/Daily-Coading/tree/master/0300-longest-increasing-subsequence) |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/manishmotirale/Daily-Coading/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
 | [0312-burst-balloons](https://github.com/manishmotirale/Daily-Coading/tree/master/0312-burst-balloons) |
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/manishmotirale/Daily-Coading/tree/master/0070-climbing-stairs) |
 | [0089-gray-code](https://github.com/manishmotirale/Daily-Coading/tree/master/0089-gray-code) |
 | [0149-max-points-on-a-line](https://github.com/manishmotirale/Daily-Coading/tree/master/0149-max-points-on-a-line) |
+| [0204-count-primes](https://github.com/manishmotirale/Daily-Coading/tree/master/0204-count-primes) |
 | [0233-number-of-digit-one](https://github.com/manishmotirale/Daily-Coading/tree/master/0233-number-of-digit-one) |
 | [0368-largest-divisible-subset](https://github.com/manishmotirale/Daily-Coading/tree/master/0368-largest-divisible-subset) |
 | [0371-sum-of-two-integers](https://github.com/manishmotirale/Daily-Coading/tree/master/0371-sum-of-two-integers) |
@@ -332,4 +334,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/manishmotirale/Daily-Coading/tree/master/0148-sort-list) |
+## Enumeration
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/manishmotirale/Daily-Coading/tree/master/0204-count-primes) |
+## Number Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/manishmotirale/Daily-Coading/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/manishmotirale/Daily-Coading/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/manishmotirale/Daily-Coading/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/manishmotirale/Daily-Coading/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
