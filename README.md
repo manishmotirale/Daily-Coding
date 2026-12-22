@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0931-minimum-falling-path-sum](https://github.com/manishmotirale/Daily-Coading/tree/master/0931-minimum-falling-path-sum) |
 | [0983-minimum-cost-for-tickets](https://github.com/manishmotirale/Daily-Coading/tree/master/0983-minimum-cost-for-tickets) |
 | [0994-rotting-oranges](https://github.com/manishmotirale/Daily-Coading/tree/master/0994-rotting-oranges) |
+| [1020-number-of-enclaves](https://github.com/manishmotirale/Daily-Coading/tree/master/1020-number-of-enclaves) |
 | [1043-partition-array-for-maximum-sum](https://github.com/manishmotirale/Daily-Coading/tree/master/1043-partition-array-for-maximum-sum) |
 | [1048-longest-string-chain](https://github.com/manishmotirale/Daily-Coading/tree/master/1048-longest-string-chain) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/manishmotirale/Daily-Coading/tree/master/1277-count-square-submatrices-with-all-ones) |
@@ -82,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0883-projection-area-of-3d-shapes](https://github.com/manishmotirale/Daily-Coading/tree/master/0883-projection-area-of-3d-shapes) |
 | [0931-minimum-falling-path-sum](https://github.com/manishmotirale/Daily-Coading/tree/master/0931-minimum-falling-path-sum) |
 | [0994-rotting-oranges](https://github.com/manishmotirale/Daily-Coading/tree/master/0994-rotting-oranges) |
+| [1020-number-of-enclaves](https://github.com/manishmotirale/Daily-Coading/tree/master/1020-number-of-enclaves) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/manishmotirale/Daily-Coading/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1463-cherry-pickup-ii](https://github.com/manishmotirale/Daily-Coading/tree/master/1463-cherry-pickup-ii) |
 ## Polygons
@@ -219,6 +221,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0684-redundant-connection](https://github.com/manishmotirale/Daily-Coading/tree/master/0684-redundant-connection) |
 | [0733-flood-fill](https://github.com/manishmotirale/Daily-Coading/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/manishmotirale/Daily-Coading/tree/master/0994-rotting-oranges) |
+| [1020-number-of-enclaves](https://github.com/manishmotirale/Daily-Coading/tree/master/1020-number-of-enclaves) |
 ## Complete Knapsack
 |  |
 | ------- |
@@ -318,6 +321,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/manishmotirale/Daily-Coading/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/manishmotirale/Daily-Coading/tree/master/0684-redundant-connection) |
 | [0733-flood-fill](https://github.com/manishmotirale/Daily-Coading/tree/master/0733-flood-fill) |
+| [1020-number-of-enclaves](https://github.com/manishmotirale/Daily-Coading/tree/master/1020-number-of-enclaves) |
 ## Graph Theory
 |  |
 | ------- |
@@ -335,6 +339,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/manishmotirale/Daily-Coading/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/manishmotirale/Daily-Coading/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/manishmotirale/Daily-Coading/tree/master/0684-redundant-connection) |
+| [1020-number-of-enclaves](https://github.com/manishmotirale/Daily-Coading/tree/master/1020-number-of-enclaves) |
 ## Merge Sort
 |  |
 | ------- |
