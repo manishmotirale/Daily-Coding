@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/manishmotirale/Daily-Coading/tree/master/0001-two-sum) |
+| [0015-3sum](https://github.com/manishmotirale/Daily-Coading/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/manishmotirale/Daily-Coading/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0036-valid-sudoku](https://github.com/manishmotirale/Daily-Coading/tree/master/0036-valid-sudoku) |
 | [0063-unique-paths-ii](https://github.com/manishmotirale/Daily-Coading/tree/master/0063-unique-paths-ii) |
@@ -236,6 +237,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/manishmotirale/Daily-Coading/tree/master/0015-3sum) |
 | [0148-sort-list](https://github.com/manishmotirale/Daily-Coading/tree/master/0148-sort-list) |
 | [0368-largest-divisible-subset](https://github.com/manishmotirale/Daily-Coading/tree/master/0368-largest-divisible-subset) |
 | [0977-squares-of-a-sorted-array](https://github.com/manishmotirale/Daily-Coading/tree/master/0977-squares-of-a-sorted-array) |
@@ -294,6 +296,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/manishmotirale/Daily-Coading/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/manishmotirale/Daily-Coading/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0148-sort-list](https://github.com/manishmotirale/Daily-Coading/tree/master/0148-sort-list) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/manishmotirale/Daily-Coading/tree/master/0167-two-sum-ii-input-array-is-sorted) |
