@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0812-largest-triangle-area](https://github.com/manishmotirale/Daily-Coading/tree/master/0812-largest-triangle-area) |
 | [0883-projection-area-of-3d-shapes](https://github.com/manishmotirale/Daily-Coading/tree/master/0883-projection-area-of-3d-shapes) |
 | [0931-minimum-falling-path-sum](https://github.com/manishmotirale/Daily-Coading/tree/master/0931-minimum-falling-path-sum) |
+| [0977-squares-of-a-sorted-array](https://github.com/manishmotirale/Daily-Coading/tree/master/0977-squares-of-a-sorted-array) |
 | [0983-minimum-cost-for-tickets](https://github.com/manishmotirale/Daily-Coading/tree/master/0983-minimum-cost-for-tickets) |
 | [0994-rotting-oranges](https://github.com/manishmotirale/Daily-Coading/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/manishmotirale/Daily-Coading/tree/master/1020-number-of-enclaves) |
@@ -236,6 +237,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0148-sort-list](https://github.com/manishmotirale/Daily-Coading/tree/master/0148-sort-list) |
 | [0368-largest-divisible-subset](https://github.com/manishmotirale/Daily-Coading/tree/master/0368-largest-divisible-subset) |
+| [0977-squares-of-a-sorted-array](https://github.com/manishmotirale/Daily-Coading/tree/master/0977-squares-of-a-sorted-array) |
 | [1048-longest-string-chain](https://github.com/manishmotirale/Daily-Coading/tree/master/1048-longest-string-chain) |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/manishmotirale/Daily-Coading/tree/master/1547-minimum-cost-to-cut-a-stick) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/manishmotirale/Daily-Coading/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -295,6 +297,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0148-sort-list](https://github.com/manishmotirale/Daily-Coading/tree/master/0148-sort-list) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/manishmotirale/Daily-Coading/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0234-palindrome-linked-list](https://github.com/manishmotirale/Daily-Coading/tree/master/0234-palindrome-linked-list) |
+| [0977-squares-of-a-sorted-array](https://github.com/manishmotirale/Daily-Coading/tree/master/0977-squares-of-a-sorted-array) |
 | [1048-longest-string-chain](https://github.com/manishmotirale/Daily-Coading/tree/master/1048-longest-string-chain) |
 ## Binary Indexed Tree
 |  |
