@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0746-min-cost-climbing-stairs](https://github.com/manishmotirale/Daily-Coading/tree/master/0746-min-cost-climbing-stairs) |
 | [0812-largest-triangle-area](https://github.com/manishmotirale/Daily-Coading/tree/master/0812-largest-triangle-area) |
 | [0883-projection-area-of-3d-shapes](https://github.com/manishmotirale/Daily-Coading/tree/master/0883-projection-area-of-3d-shapes) |
+| [0904-fruit-into-baskets](https://github.com/manishmotirale/Daily-Coading/tree/master/0904-fruit-into-baskets) |
 | [0931-minimum-falling-path-sum](https://github.com/manishmotirale/Daily-Coading/tree/master/0931-minimum-falling-path-sum) |
 | [0977-squares-of-a-sorted-array](https://github.com/manishmotirale/Daily-Coading/tree/master/0977-squares-of-a-sorted-array) |
 | [0983-minimum-cost-for-tickets](https://github.com/manishmotirale/Daily-Coading/tree/master/0983-minimum-cost-for-tickets) |
@@ -106,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/manishmotirale/Daily-Coading/tree/master/0036-valid-sudoku) |
 | [0146-lru-cache](https://github.com/manishmotirale/Daily-Coading/tree/master/0146-lru-cache) |
 | [0149-max-points-on-a-line](https://github.com/manishmotirale/Daily-Coading/tree/master/0149-max-points-on-a-line) |
+| [0904-fruit-into-baskets](https://github.com/manishmotirale/Daily-Coading/tree/master/0904-fruit-into-baskets) |
 | [1048-longest-string-chain](https://github.com/manishmotirale/Daily-Coading/tree/master/1048-longest-string-chain) |
 ## Euclidean Algorithm
 |  |
@@ -284,6 +286,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/manishmotirale/Daily-Coading/tree/master/0209-minimum-size-subarray-sum) |
 | [0643-maximum-average-subarray-i](https://github.com/manishmotirale/Daily-Coading/tree/master/0643-maximum-average-subarray-i) |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/manishmotirale/Daily-Coading/tree/master/0718-maximum-length-of-repeated-subarray) |
+| [0904-fruit-into-baskets](https://github.com/manishmotirale/Daily-Coading/tree/master/0904-fruit-into-baskets) |
 ## Rolling Hash
 |  |
 | ------- |
