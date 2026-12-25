@@ -5,7 +5,7 @@ public:
         int n = nums.size();
         int res = INT_MAX;
 
-        while (high < n) {
+        for (high = 0; high < n; high++) {
             // Expand window
             sum += nums[high];
 
@@ -15,8 +15,6 @@ public:
                 sum -= nums[low];
                 low++;
             }
-
-            high++;
         }
 
         return (res == INT_MAX) ? 0 : res;
