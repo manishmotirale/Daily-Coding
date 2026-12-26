@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/manishmotirale/Daily-Coading/tree/master/0200-number-of-islands) |
 | [0204-count-primes](https://github.com/manishmotirale/Daily-Coading/tree/master/0204-count-primes) |
 | [0209-minimum-size-subarray-sum](https://github.com/manishmotirale/Daily-Coading/tree/master/0209-minimum-size-subarray-sum) |
+| [0287-find-the-duplicate-number](https://github.com/manishmotirale/Daily-Coading/tree/master/0287-find-the-duplicate-number) |
 | [0300-longest-increasing-subsequence](https://github.com/manishmotirale/Daily-Coading/tree/master/0300-longest-increasing-subsequence) |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/manishmotirale/Daily-Coading/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
 | [0312-burst-balloons](https://github.com/manishmotirale/Daily-Coading/tree/master/0312-burst-balloons) |
@@ -136,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/manishmotirale/Daily-Coading/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/manishmotirale/Daily-Coading/tree/master/0137-single-number-ii) |
 | [0191-number-of-1-bits](https://github.com/manishmotirale/Daily-Coading/tree/master/0191-number-of-1-bits) |
+| [0287-find-the-duplicate-number](https://github.com/manishmotirale/Daily-Coading/tree/master/0287-find-the-duplicate-number) |
 | [0371-sum-of-two-integers](https://github.com/manishmotirale/Daily-Coading/tree/master/0371-sum-of-two-integers) |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/manishmotirale/Daily-Coading/tree/master/2433-find-the-original-array-of-prefix-xor) |
 ## Dynamic Programming
@@ -289,6 +291,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/manishmotirale/Daily-Coading/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/manishmotirale/Daily-Coading/tree/master/0209-minimum-size-subarray-sum) |
+| [0287-find-the-duplicate-number](https://github.com/manishmotirale/Daily-Coading/tree/master/0287-find-the-duplicate-number) |
 | [0300-longest-increasing-subsequence](https://github.com/manishmotirale/Daily-Coading/tree/master/0300-longest-increasing-subsequence) |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/manishmotirale/Daily-Coading/tree/master/0718-maximum-length-of-repeated-subarray) |
 | [1004-max-consecutive-ones-iii](https://github.com/manishmotirale/Daily-Coading/tree/master/1004-max-consecutive-ones-iii) |
@@ -335,6 +338,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0148-sort-list](https://github.com/manishmotirale/Daily-Coading/tree/master/0148-sort-list) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/manishmotirale/Daily-Coading/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0234-palindrome-linked-list](https://github.com/manishmotirale/Daily-Coading/tree/master/0234-palindrome-linked-list) |
+| [0287-find-the-duplicate-number](https://github.com/manishmotirale/Daily-Coading/tree/master/0287-find-the-duplicate-number) |
 | [0876-middle-of-the-linked-list](https://github.com/manishmotirale/Daily-Coading/tree/master/0876-middle-of-the-linked-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/manishmotirale/Daily-Coading/tree/master/0977-squares-of-a-sorted-array) |
 | [1048-longest-string-chain](https://github.com/manishmotirale/Daily-Coading/tree/master/1048-longest-string-chain) |
@@ -453,4 +457,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0141-linked-list-cycle](https://github.com/manishmotirale/Daily-Coading/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/manishmotirale/Daily-Coading/tree/master/0142-linked-list-cycle-ii) |
+| [0287-find-the-duplicate-number](https://github.com/manishmotirale/Daily-Coading/tree/master/0287-find-the-duplicate-number) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/manishmotirale/Daily-Coading/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->
