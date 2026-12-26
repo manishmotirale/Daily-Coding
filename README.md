@@ -209,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0146-lru-cache](https://github.com/manishmotirale/Daily-Coading/tree/master/0146-lru-cache) |
 | [0148-sort-list](https://github.com/manishmotirale/Daily-Coading/tree/master/0148-sort-list) |
 | [0234-palindrome-linked-list](https://github.com/manishmotirale/Daily-Coading/tree/master/0234-palindrome-linked-list) |
+| [0876-middle-of-the-linked-list](https://github.com/manishmotirale/Daily-Coading/tree/master/0876-middle-of-the-linked-list) |
 ## Design
 |  |
 | ------- |
@@ -334,6 +335,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0148-sort-list](https://github.com/manishmotirale/Daily-Coading/tree/master/0148-sort-list) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/manishmotirale/Daily-Coading/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0234-palindrome-linked-list](https://github.com/manishmotirale/Daily-Coading/tree/master/0234-palindrome-linked-list) |
+| [0876-middle-of-the-linked-list](https://github.com/manishmotirale/Daily-Coading/tree/master/0876-middle-of-the-linked-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/manishmotirale/Daily-Coading/tree/master/0977-squares-of-a-sorted-array) |
 | [1048-longest-string-chain](https://github.com/manishmotirale/Daily-Coading/tree/master/1048-longest-string-chain) |
 ## Binary Indexed Tree
