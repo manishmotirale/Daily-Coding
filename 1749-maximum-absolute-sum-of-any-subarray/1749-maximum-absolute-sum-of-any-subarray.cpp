@@ -1,5 +1,10 @@
 class Solution {
 public:
+    // We can Also use:
+    // maxSum = kadaneMax(arr)
+    // minSum = kadaneMin(arr)
+    // return max(abs(maxSum), abs(minSum))
+    
     int maxAbsoluteSum(vector<int>& nums) {
         int maxSum = nums[0];
         int minSum = nums[0];
