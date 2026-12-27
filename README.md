@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/manishmotirale/Daily-Coading/tree/master/0016-3sum-closest) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/manishmotirale/Daily-Coading/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0036-valid-sudoku](https://github.com/manishmotirale/Daily-Coading/tree/master/0036-valid-sudoku) |
+| [0053-maximum-subarray](https://github.com/manishmotirale/Daily-Coading/tree/master/0053-maximum-subarray) |
 | [0063-unique-paths-ii](https://github.com/manishmotirale/Daily-Coading/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/manishmotirale/Daily-Coading/tree/master/0064-minimum-path-sum) |
 | [0075-sort-colors](https://github.com/manishmotirale/Daily-Coading/tree/master/0075-sort-colors) |
@@ -129,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/manishmotirale/Daily-Coading/tree/master/0053-maximum-subarray) |
 | [0148-sort-list](https://github.com/manishmotirale/Daily-Coading/tree/master/0148-sort-list) |
 | [0191-number-of-1-bits](https://github.com/manishmotirale/Daily-Coading/tree/master/0191-number-of-1-bits) |
 ## Bit Manipulation
@@ -146,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0044-wildcard-matching](https://github.com/manishmotirale/Daily-Coading/tree/master/0044-wildcard-matching) |
+| [0053-maximum-subarray](https://github.com/manishmotirale/Daily-Coading/tree/master/0053-maximum-subarray) |
 | [0062-unique-paths](https://github.com/manishmotirale/Daily-Coading/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/manishmotirale/Daily-Coading/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/manishmotirale/Daily-Coading/tree/master/0064-minimum-path-sum) |
