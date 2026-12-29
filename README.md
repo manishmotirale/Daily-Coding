@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0974-subarray-sums-divisible-by-k](https://github.com/manishmotirale/Daily-Coading/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0977-squares-of-a-sorted-array](https://github.com/manishmotirale/Daily-Coading/tree/master/0977-squares-of-a-sorted-array) |
 | [0983-minimum-cost-for-tickets](https://github.com/manishmotirale/Daily-Coading/tree/master/0983-minimum-cost-for-tickets) |
+| [0986-interval-list-intersections](https://github.com/manishmotirale/Daily-Coading/tree/master/0986-interval-list-intersections) |
 | [0994-rotting-oranges](https://github.com/manishmotirale/Daily-Coading/tree/master/0994-rotting-oranges) |
 | [1004-max-consecutive-ones-iii](https://github.com/manishmotirale/Daily-Coading/tree/master/1004-max-consecutive-ones-iii) |
 | [1020-number-of-enclaves](https://github.com/manishmotirale/Daily-Coading/tree/master/1020-number-of-enclaves) |
@@ -366,6 +367,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/manishmotirale/Daily-Coading/tree/master/0287-find-the-duplicate-number) |
 | [0876-middle-of-the-linked-list](https://github.com/manishmotirale/Daily-Coading/tree/master/0876-middle-of-the-linked-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/manishmotirale/Daily-Coading/tree/master/0977-squares-of-a-sorted-array) |
+| [0986-interval-list-intersections](https://github.com/manishmotirale/Daily-Coading/tree/master/0986-interval-list-intersections) |
 | [1048-longest-string-chain](https://github.com/manishmotirale/Daily-Coading/tree/master/1048-longest-string-chain) |
 ## Binary Indexed Tree
 |  |
@@ -512,4 +514,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0620-not-boring-movies](https://github.com/manishmotirale/Daily-Coading/tree/master/0620-not-boring-movies) |
 | [1141-user-activity-for-the-past-30-days-i](https://github.com/manishmotirale/Daily-Coading/tree/master/1141-user-activity-for-the-past-30-days-i) |
 | [1193-monthly-transactions-i](https://github.com/manishmotirale/Daily-Coading/tree/master/1193-monthly-transactions-i) |
+## Sweep Line
+|  |
+| ------- |
+| [0986-interval-list-intersections](https://github.com/manishmotirale/Daily-Coading/tree/master/0986-interval-list-intersections) |
 <!---LeetCode Topics End-->
