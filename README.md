@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/manishmotirale/Daily-Coading/tree/master/1547-minimum-cost-to-cut-a-stick) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/manishmotirale/Daily-Coading/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/manishmotirale/Daily-Coading/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/manishmotirale/Daily-Coading/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/manishmotirale/Daily-Coading/tree/master/2433-find-the-original-array-of-prefix-xor) |
 ## Math
 |  |
@@ -289,6 +290,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1048-longest-string-chain](https://github.com/manishmotirale/Daily-Coading/tree/master/1048-longest-string-chain) |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/manishmotirale/Daily-Coading/tree/master/1547-minimum-cost-to-cut-a-stick) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/manishmotirale/Daily-Coading/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/manishmotirale/Daily-Coading/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## String
 |  |
 | ------- |
@@ -346,6 +348,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0044-wildcard-matching](https://github.com/manishmotirale/Daily-Coading/tree/master/0044-wildcard-matching) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/manishmotirale/Daily-Coading/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/manishmotirale/Daily-Coading/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/manishmotirale/Daily-Coading/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Longest Increasing Subsequence
 |  |
 | ------- |
@@ -369,6 +372,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0977-squares-of-a-sorted-array](https://github.com/manishmotirale/Daily-Coading/tree/master/0977-squares-of-a-sorted-array) |
 | [0986-interval-list-intersections](https://github.com/manishmotirale/Daily-Coading/tree/master/0986-interval-list-intersections) |
 | [1048-longest-string-chain](https://github.com/manishmotirale/Daily-Coading/tree/master/1048-longest-string-chain) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/manishmotirale/Daily-Coading/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Binary Indexed Tree
 |  |
 | ------- |
@@ -484,6 +488,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0724-find-pivot-index](https://github.com/manishmotirale/Daily-Coading/tree/master/0724-find-pivot-index) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/manishmotirale/Daily-Coading/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/manishmotirale/Daily-Coading/tree/master/1004-max-consecutive-ones-iii) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/manishmotirale/Daily-Coading/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -518,4 +523,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0986-interval-list-intersections](https://github.com/manishmotirale/Daily-Coading/tree/master/0986-interval-list-intersections) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/manishmotirale/Daily-Coading/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 <!---LeetCode Topics End-->
