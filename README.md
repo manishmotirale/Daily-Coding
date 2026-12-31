@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0368-largest-divisible-subset](https://github.com/manishmotirale/Daily-Coading/tree/master/0368-largest-divisible-subset) |
 | [0416-partition-equal-subset-sum](https://github.com/manishmotirale/Daily-Coading/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/manishmotirale/Daily-Coading/tree/master/0494-target-sum) |
+| [0503-next-greater-element-ii](https://github.com/manishmotirale/Daily-Coading/tree/master/0503-next-greater-element-ii) |
 | [0518-coin-change-ii](https://github.com/manishmotirale/Daily-Coading/tree/master/0518-coin-change-ii) |
 | [0525-contiguous-array](https://github.com/manishmotirale/Daily-Coading/tree/master/0525-contiguous-array) |
 | [0542-01-matrix](https://github.com/manishmotirale/Daily-Coading/tree/master/0542-01-matrix) |
@@ -392,6 +393,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0084-largest-rectangle-in-histogram](https://github.com/manishmotirale/Daily-Coading/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/manishmotirale/Daily-Coading/tree/master/0085-maximal-rectangle) |
 | [0234-palindrome-linked-list](https://github.com/manishmotirale/Daily-Coading/tree/master/0234-palindrome-linked-list) |
+| [0503-next-greater-element-ii](https://github.com/manishmotirale/Daily-Coading/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/manishmotirale/Daily-Coading/tree/master/0739-daily-temperatures) |
 | [0901-online-stock-span](https://github.com/manishmotirale/Daily-Coading/tree/master/0901-online-stock-span) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/manishmotirale/Daily-Coading/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -400,6 +402,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/manishmotirale/Daily-Coading/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/manishmotirale/Daily-Coading/tree/master/0085-maximal-rectangle) |
+| [0503-next-greater-element-ii](https://github.com/manishmotirale/Daily-Coading/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/manishmotirale/Daily-Coading/tree/master/0739-daily-temperatures) |
 | [0901-online-stock-span](https://github.com/manishmotirale/Daily-Coading/tree/master/0901-online-stock-span) |
 ## Range Minimum/Maximum Query
