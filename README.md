@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0718-maximum-length-of-repeated-subarray](https://github.com/manishmotirale/Daily-Coading/tree/master/0718-maximum-length-of-repeated-subarray) |
 | [0724-find-pivot-index](https://github.com/manishmotirale/Daily-Coading/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/manishmotirale/Daily-Coading/tree/master/0733-flood-fill) |
+| [0739-daily-temperatures](https://github.com/manishmotirale/Daily-Coading/tree/master/0739-daily-temperatures) |
 | [0746-min-cost-climbing-stairs](https://github.com/manishmotirale/Daily-Coading/tree/master/0746-min-cost-climbing-stairs) |
 | [0812-largest-triangle-area](https://github.com/manishmotirale/Daily-Coading/tree/master/0812-largest-triangle-area) |
 | [0883-projection-area-of-3d-shapes](https://github.com/manishmotirale/Daily-Coading/tree/master/0883-projection-area-of-3d-shapes) |
@@ -391,6 +392,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0084-largest-rectangle-in-histogram](https://github.com/manishmotirale/Daily-Coading/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/manishmotirale/Daily-Coading/tree/master/0085-maximal-rectangle) |
 | [0234-palindrome-linked-list](https://github.com/manishmotirale/Daily-Coading/tree/master/0234-palindrome-linked-list) |
+| [0739-daily-temperatures](https://github.com/manishmotirale/Daily-Coading/tree/master/0739-daily-temperatures) |
 | [0901-online-stock-span](https://github.com/manishmotirale/Daily-Coading/tree/master/0901-online-stock-span) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/manishmotirale/Daily-Coading/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Monotonic Stack
@@ -398,6 +400,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/manishmotirale/Daily-Coading/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/manishmotirale/Daily-Coading/tree/master/0085-maximal-rectangle) |
+| [0739-daily-temperatures](https://github.com/manishmotirale/Daily-Coading/tree/master/0739-daily-temperatures) |
 | [0901-online-stock-span](https://github.com/manishmotirale/Daily-Coading/tree/master/0901-online-stock-span) |
 ## Range Minimum/Maximum Query
 |  |
