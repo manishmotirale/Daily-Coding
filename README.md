@@ -136,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0904-fruit-into-baskets](https://github.com/manishmotirale/Daily-Coading/tree/master/0904-fruit-into-baskets) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/manishmotirale/Daily-Coading/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1048-longest-string-chain](https://github.com/manishmotirale/Daily-Coading/tree/master/1048-longest-string-chain) |
+| [2716-minimize-string-length](https://github.com/manishmotirale/Daily-Coading/tree/master/2716-minimize-string-length) |
 ## Euclidean Algorithm
 |  |
 | ------- |
@@ -313,6 +314,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1143-longest-common-subsequence](https://github.com/manishmotirale/Daily-Coading/tree/master/1143-longest-common-subsequence) |
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/manishmotirale/Daily-Coading/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/manishmotirale/Daily-Coading/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
+| [2716-minimize-string-length](https://github.com/manishmotirale/Daily-Coading/tree/master/2716-minimize-string-length) |
 ## Longest Common Subsequence
 |  |
 | ------- |
